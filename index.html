@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | UI/UX Designer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Animate on Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Layer (Modern Editorial) -->
+    <div class="bg-mesh">
+        <div class="mesh-blob mesh-blob-1"></div>
+        <div class="mesh-blob mesh-blob-2"></div>
+        <div class="mesh-blob mesh-blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">VINEETH P</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="bi bi-list"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-black" href="#contact">Contact</a></li>
+                    <li class="nav-item d-flex align-items-center ms-2">
+                        <button id="theme-toggle"
+                            class="btn btn-outline-secondary rounded-circle p-2 d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <i class="bi bi-moon-stars"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero d-flex align-items-center overflow-hidden">
+        <div class="container-fluid px-lg-5">
+            <div class="row align-items-center g-5" data-aos="fade-up">
+                <!-- Left Content -->
+                <div class="col-lg-7 text-start">
+                    <div class="ps-lg-5">
+                        <span class="badge border bg-dark text-white mb-4 px-3 py-2 rounded-pill small fw-bold">
+                            <i class="bi bi-stars me-2 text-warning"></i>MERN & AI Expert
+                        </span>
+                        <h1 class="display-1 fw-bold mb-4 text-start text-white" style="letter-spacing: -2px;">
+                            Bridging Modern <span class="text-accent-yellow">Full Stack</span> <br>
+                            Architecture with <span class="text-accent-yellow">AI-Driven</span> Intelligence.
+                        </h1>
+                        <p class="h5 text-secondary mb-4 text-start fw-normal">B.Tech Computer Science & Business
+                            Systems</p>
+                        <p class="lead text-dim mb-5 text-start" style="max-width: 600px; line-height: 1.8;">
+                            I engineer scalable, user-centric applications while integrating predictive intelligence to
+                            solve real-world business challenges.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 justify-content-start">
+                            <a href="#work" class="btn-hero-dark">
+                                Explore Protofolio <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                            <a href="#contact" class="btn-hero-outline">
+                                Let's Connect
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Visual -->
+                <div class="col-lg-5 ps-lg-5" data-aos="fade-left" data-aos-delay="200">
+                    <div class="hero-visual-card">
+                        <div
+                            class="floating-badge top-0 start-0 translate-middle-y bg-dark p-3 shadow-lg rounded-4 d-flex align-items-center border border-secondary">
+                            <div class="p-2 rounded-circle me-3" style="background: var(--yellow-accent);"><i
+                                    class="bi bi-lightning-fill text-dark"></i></div>
+                            <div class="text-white">
+                                <p class="small text-muted mb-0">Latest Achievement</p>
+                                <p class="fw-bold mb-0">Google AI Intern</p>
+                            </div>
+                        </div>
+
+                        <div class="hero-img-box rounded-4 overflow-hidden border border-secondary mb-4"
+                            style="background: #111; height: 450px;">
+                            <img src="employee.png" alt="AI Interface" class="w-100 h-100 object-fit-cover opacity-75">
+                        </div>
+
+                        <!-- Enhanced Sub-Layout under Image -->
+                        <div class="p-4 bg-dark rounded-4 border border-secondary mt-3 shadow-lg" data-aos="fade-up"
+                            data-aos-delay="400">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <p class="small mb-1 mono" style="color: var(--yellow-accent);">Core Focus</p>
+                                    <p class="fw-bold mb-0 text-white h5">Neural Networks</p>
+                                </div>
+                                <div class="col-6">
+                                    <p class="small mb-1 mono" style="color: var(--yellow-accent);">Stack</p>
+                                    <p class="fw-bold mb-0 text-white h5">MERN + Python</p>
+                                </div>
+                                <div class="col-12 mt-3 pt-3 border-top border-secondary">
+                                    <div class="d-flex gap-2 flex-wrap">
+                                        <span
+                                            class="badge border border-secondary text-white px-2 py-1 small rounded-1 fw-normal">Scalability</span>
+                                        <span
+                                            class="badge border border-secondary text-white px-2 py-1 small rounded-1 fw-normal">Data
+                                            Security</span>
+                                        <span
+                                            class="badge border border-secondary text-white px-2 py-1 small rounded-1 fw-normal">Predictive
+                                            UI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Image Fix for Energy -->
+    <!-- (Wait, I'll just change energy.jpg to energy_predictor.jpg in index.html to avoid cp failure) -->
+    <!-- Work Section -->
+    <section id="work" class="section-padding border-top-dim">
+        <div class="container-fluid px-lg-5 text-start">
+            <div class="row mb-5">
+                <div class="col-12" data-aos="fade-up">
+                    <h2 class="display-3 mb-3">Featured Work</h2>
+                    <p class="text-dim lead">A selection of my recent full-stack and AI projects.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Project 1: Staff Management System -->
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up">
+                    <div class="m-card project-trigger" data-project="Staff Management System">
+                        <div class="project-img-container" style="height: 300px; background: #fff;">
+                            <img src="staff.png" alt="Staff Management System" class="w-100 h-100 object-fit-contain">
+                        </div>
+                        <div class="p-4 bg-dark text-white text-start">
+                            <h3 class="h5 mb-2 fw-bold">Staff Management</h3>
+                            <p class="text-secondary smaller mb-3">Robust CRUD for role-based staff records management.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge border text-dark fw-normal px-2 py-1">Node | MySQL</span>
+                                <a href="#" class="text-accent-yellow text-decoration-none fw-bold small">View Case
+                                    Study
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2: AI-Based Employee Management -->
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="m-card project-trigger" data-project="AI Employee Management System">
+                        <div class="project-img-container" style="height: 300px; background: #fff;">
+                            <img src="employee.png" alt="AI Employee Management" class="w-100 h-100 object-fit-contain">
+                        </div>
+                        <div class="p-4 bg-dark text-white text-start">
+                            <h3 class="h5 mb-2 fw-bold">AI Employee System</h3>
+                            <p class="text-secondary smaller mb-3">AI models for performance analysis & decision
+                                support.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge border text-dark fw-normal px-2 py-1">Python | React</span>
+                                <a href="#" class="text-accent-yellow text-decoration-none fw-bold small">View Case
+                                    Study
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3: AI Energy Predictor -->
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="m-card project-trigger" data-project="AI Energy Predictor">
+                        <div class="project-img-container" style="height: 300px; background: #fff;">
+                            <img src="energy_predictor.jpg" alt="AI Energy Predictor"
+                                class="w-100 h-100 object-fit-contain">
+                        </div>
+                        <div class="p-4 bg-dark text-white text-start">
+                            <h3 class="h5 mb-2 fw-bold">Energy Predictor</h3>
+                            <p class="text-secondary smaller mb-3">Predictive analytics for residential energy
+                                optimization.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge border text-dark fw-normal px-2 py-1">AI | ML</span>
+                                <a href="#" class="text-accent-yellow text-decoration-none fw-bold small">View Case
+                                    Study
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4: MERN Student System -->
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="m-card project-trigger" data-project="MERN Student System">
+                        <div class="project-img-container" style="height: 300px; background: #fff;">
+                            <img src="student.png" alt="MERN Student System" class="w-100 h-100 object-fit-contain">
+                        </div>
+                        <div class="p-4 bg-dark text-white text-start">
+                            <h3 class="h5 mb-2 fw-bold">Student System</h3>
+                            <p class="text-secondary smaller mb-3">Scalable MERN stack student records management.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge border text-white fw-normal px-2 py-1">MERN | MongoDB</span>
+                                <a href="#" class="text-accent-yellow text-decoration-none fw-bold small">View Case
+                                    Study
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Professional Narrative (About) -->
+    <section id="about" class="section-padding border-top-dim">
+        <div class="container-fluid px-lg-5">
+            <div class="row align-items-start g-5 mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-3 mb-4">The Professional Narrative</h2>
+                </div>
+            </div>
+            <div class="row align-items-start g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="m-card profile-img-circular p-0 border-0 shadow-sm" style="overflow: hidden;">
+                        <div class="profile-img-container" style="background-image: url('profile.jpg');"></div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <h2 class="display-3 mb-4 text-start">The Professional Narrative</h2>
+                    <h3 class="h4 mb-4 fw-normal text-start">Crafting modern <span class="text-accent-yellow">Full
+                            Stack</span>
+                        solutions with <span class="text-accent-yellow">predictive intelligence</span>.</h3>
+
+                    <p class="text-secondary mb-4">Specializing in the MERN stack and AI implementation, I bridge the
+                        gap between rigorous technical architecture and intuitive user experiences. My approach focuses
+                        on scalability, clean code, and strategic problem-solving.</p>
+
+                    <div class="d-flex flex-wrap gap-2 mb-5">
+                        <span class="badge-skill">React.js</span>
+                        <span class="badge-skill">Node.js</span>
+                        <span class="badge-skill">MongoDB</span>
+                        <span class="badge-skill">Java (OOP)</span>
+                        <span class="badge-skill">AI/ML</span>
+                        <span class="badge-skill">Python</span>
+                    </div>
+
+                    <div class="quote-box">
+                        <p>"Seeking a challenging position to utilize JavaScript, Python, and database knowledge for
+                            scalable, user-focused apps."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Philosophy Section -->
+    <section id="philosophy" class="section-padding border-top-dim bg-mesh-alt">
+        <div class="container-fluid px-lg-5">
+            <div class="row mb-5">
+                <div class="col-12" data-aos="fade-up">
+                    <h2 class="display-3 mb-3">Design Philosophy</h2>
+                    <p class="text-dim lead">Building with intent, clarity, and structure.</p>
+                </div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Point 1 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">01</div>
+                        <h4 class="h5 mb-3">Usability & Visual Clarity</h4>
+                        <p class="text-secondary smaller">Moving beyond theory to start solving real interface problems
+                            with a clear focus on structure.</p>
+                    </div>
+                </div>
+                <!-- Point 2 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="50">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">02</div>
+                        <h4 class="h5 mb-3">Proof of Concept</h4>
+                        <p class="text-secondary smaller">Creating proof of work to reflect an approach of simple,
+                            functional, and user-focused thinking.</p>
+                    </div>
+                </div>
+                <!-- Point 3 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">03</div>
+                        <h4 class="h5 mb-3">Representation of Thinking</h4>
+                        <p class="text-secondary smaller">A portfolio is not just a collection of screens; it is a
+                            representation of structured design logic.</p>
+                    </div>
+                </div>
+                <!-- Point 4 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="150">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">04</div>
+                        <h4 class="h5 mb-3">Active Application</h4>
+                        <p class="text-secondary smaller">Shifting from learning concepts to applying them across
+                            layouts with consistency and usability.</p>
+                    </div>
+                </div>
+                <!-- Point 5 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">05</div>
+                        <h4 class="h5 mb-3">Intent over Decoration</h4>
+                        <p class="text-secondary smaller">Every section is designed with intent, not just decoration,
+                            aimed at active creation and refinement.</p>
+                    </div>
+                </div>
+                <!-- Point 6 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="250">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">06</div>
+                        <h4 class="h5 mb-3">Clarity over Complexity</h4>
+                        <p class="text-secondary smaller">Building a foundation in UI design by prioritizing clarity in
+                            structured thinking.</p>
+                    </div>
+                </div>
+                <!-- Point 7 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">07</div>
+                        <h4 class="h5 mb-3">Practical Decisions</h4>
+                        <p class="text-secondary smaller">Focusing on practical design decisions and usability rather
+                            than just being "job ready."</p>
+                    </div>
+                </div>
+                <!-- Point 8 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="350">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">08</div>
+                        <h4 class="h5 mb-3">Solving Problems</h4>
+                        <p class="text-secondary smaller">Documenting how I think by solving interface problems with
+                            clean and structured layouts.</p>
+                    </div>
+                </div>
+                <!-- Point 9 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">09</div>
+                        <h4 class="h5 mb-3">Structured Experience</h4>
+                        <p class="text-secondary smaller">Improving user experience through simplicity and a
+                            rigorous stage-by-stage learning approach.</p>
+                    </div>
+                </div>
+                <!-- Point 10 -->
+                <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="450">
+                    <div class="philosophy-card w-100">
+                        <div class="mono text-accent-yellow mb-3">10</div>
+                        <h4 class="h5 mb-3">Continuous Growth</h4>
+                        <p class="text-secondary smaller">Embracing intentional imperfection as a pre-final year
+                            student building consistency and clarity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Professional Experience & Education -->
+    <section id="experience" class="section-padding border-top-dim">
+        <div class="container-fluid px-lg-5">
+            <div class="row g-5">
+                <!-- Column 1: Experience -->
+                <div class="col-lg-6" data-aos="fade-up">
+                    <h2 class="display-5 mb-5">Professional Experience</h2>
+
+                    <div class="exp-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h3 class="h4 fw-bold">Google AI Virtual Internship</h3>
+                            <span class="date-pill">JUL 2025 - SEP 2025</span>
+                        </div>
+                        <p class="text-dark fw-bold mb-3">Google (EduSkills)</p>
+                        <ul class="text-secondary smaller">
+                            <li>Explored machine learning foundations and scalable intelligence systems.</li>
+                            <li>Focused on predictive modeling and data-driven security projects.</li>
+                            <li>Implemented AI concepts in cloud-native environments.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h3 class="h4 fw-bold">Full Stack Web Intern</h3>
+                            <span class="date-pill">JAN 2025 - JUN 2025</span>
+                        </div>
+                        <p class="text-dark fw-bold mb-3">Grow Technologies</p>
+                        <ul class="text-secondary smaller">
+                            <li>Engineered responsive React/Tailwind interfaces and Node.js APIs.</li>
+                            <li>Optimized database performance for high-concurrency environments.</li>
+                            <li>Participated in agile sprint cycles and code review processes.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <h2 class="display-5 mb-5 text-white">Education</h2>
+
+                    <div class="edu-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h3 class="h4 fw-bold">B.Tech in CSBS</h3>
+                            <span class="date-pill">2023 - PRESENT</span>
+                        </div>
+                        <p class="text-secondary mb-3">K.S. Rangasamy College of Technology</p>
+                        <div class="p-3 bg-dark rounded-2 border border-secondary">
+                            <span class="fw-bold text-yellow">Current CGPA: 7.23</span>
+                        </div>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h3 class="h4 fw-bold">Higher Secondary</h3>
+                            <span class="date-pill">2021 - 2023</span>
+                        </div>
+                        <p class="text-secondary">Modern Academy | Percentage: 78%</p>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h3 class="h4 fw-bold">SSLC</h3>
+                            <span class="date-pill">COMPLETED 2021</span>
+                        </div>
+                        <p class="text-secondary">Consistent academic performance across foundational years.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="certifications" class="section-padding border-top-dim">
+        <div class="container-fluid px-lg-5">
+            <div class="row mb-5">
+                <div class="col-12" data-aos="fade-up">
+                    <h2 class="display-5 text-start">Certifications</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="m-card p-4">
+                        <span class="mono mb-2 d-block">May 2025</span>
+                        <h4 class="h5 mb-2">Intro to IoT</h4>
+                        <p class="text-dim small">NPTEL Certified Specialist</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="m-card p-4">
+                        <span class="mono mb-2 d-block">Jan 2025</span>
+                        <h4 class="h5 mb-2">Full Stack Development</h4>
+                        <p class="text-dim small">Grow Technologies Certified</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="m-card p-4">
+                        <span class="mono mb-2 d-block">Virtual Internship</span>
+                        <h4 class="h5 mb-2">AI Concepts</h4>
+                        <p class="text-dim small">Google Virtual Internship</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container-fluid px-lg-5 text-start">
+            <div class="row mb-5" data-aos="fade-up">
+                <div class="col-12 text-start">
+                    <h2 class="display-3 mb-4 text-start">Let's work together</h2>
+                    <p class="lead text-secondary text-start">Have a project in mind? I'd love to hear about it.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="row text-start g-5">
+                        <div class="col-lg-4" data-aos="fade-right">
+                            <h4 class="fw-bold mb-4">Contact Info</h4>
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="contact-icon-box p-3 rounded-circle me-3"><i class="bi bi-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="small text-secondary mb-0">Email</p>
+                                    <p class="fw-bold mb-0">pasupathisupaya@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="contact-icon-box p-3 rounded-circle me-3"><i class="bi bi-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="small text-secondary mb-0">Mobile</p>
+                                    <p class="fw-bold mb-0">+91 91596 69720</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-5">
+                                <div class="contact-icon-box p-3 rounded-circle me-3"><i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="small text-secondary mb-0">Location</p>
+                                    <p class="fw-bold mb-0">Namakkal, Tamil Nadu</p>
+                                </div>
+                            </div>
+
+                            <h4 class="fw-bold mb-4">Digital Footprint</h4>
+                            <div class="d-flex gap-3">
+                                <div class="social-icon-wrapper">
+                                    <a href="https://www.linkedin.com/in/vineeth-p-b149302a8/" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn border border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center social-icon"
+                                        style="width: 45px; height: 45px; color: #0077b5;"><i
+                                            class="bi bi-linkedin"></i></a>
+
+                                    <!-- LinkedIn Preview Card -->
+                                    <div class="linkedin-preview-card">
+                                        <div class="preview-content">
+                                            <div class="preview-img" style="background-image: url('profile.jpg');">
+                                            </div>
+                                            <div class="preview-info">
+                                                <h5>Vineeth P</h5>
+                                                <p class="mb-2">B.Tech CSBS | Google AI Intern | MERN Developer</p>
+                                                <div class="badge-row d-flex gap-2">
+                                                    <span
+                                                        class="badge bg-primary rounded-pill px-3 py-2 smaller btn-connect">Connect</span>
+                                                    <span
+                                                        class="badge bg-dark rounded-pill px-3 py-2 smaller">Follow</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <a href="https://github.com/vineeth35"
+                                    class="btn border border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center social-icon"
+                                    style="width: 45px; height: 45px; color: #2dba4e;"><i class="bi bi-github"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-8" data-aos="fade-left">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Name</label>
+                                    <input type="text" class="form-control p-3" placeholder="Your Name">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Email</label>
+                                    <input type="email" class="form-control p-3" placeholder="hello@example.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-bold">Message</label>
+                                    <textarea class="form-control p-3" rows="5"
+                                        placeholder="Tell me about your project"></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button class="btn btn-hero-dark w-100 py-3">SEND MESSAGE</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content rounded-5 border-secondary shadow-lg bg-black text-white">
+                <div class="modal-header border-0 p-4">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-5">
+                    <div id="modalContent">
+                        <!-- Dynamic Content will be injected here -->
+                        <div class="text-center mb-5">
+                            <span class="badge bg-dark text-white px-3 py-2 mb-3 rounded-0" id="modalCategory">UX
+                                Design</span>
+                            <h2 class="display-4 fw-bold mb-3" id="modalTitle">Project Title</h2>
+                            <p class="lead text-muted" id="modalTagline">A brief overview of what this project achieved.
+                            </p>
+                        </div>
+
+                        <div class="row section-padding pt-0">
+                            <div class="col-md-12 mb-5">
+                                <div id="modalImageContainer"
+                                    style="width: 100%; height: 450px; background: #111; border-radius: 12px; display: flex; align-items: center; justify-content: center; background-size: contain; background-repeat: no-repeat; background-position: center;">
+                                    <span class="text-secondary h3">Project Visual</span>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-8 mx-auto">
+                                <div class="mb-5">
+                                    <h3 class="fw-bold mb-4 text-accent-yellow">Abstract</h3>
+                                    <p class="text-secondary lead" id="modalAbstract">Project abstract will appear here.
+                                    </p>
+                                </div>
+                                <div class="mb-5">
+                                    <h3 class="fw-bold mb-4 text-accent-yellow">Skills Obtained</h3>
+                                    <div id="modalSkills" class="d-flex flex-wrap gap-2">
+                                        <!-- Skills buttons will be injected here -->
+                                    </div>
+                                </div>
+                                <div class="mb-5">
+                                    <h3 class="fw-bold mb-4 text-accent-yellow">Outcome</h3>
+                                    <p class="text-secondary lead" id="modalOutcome">Project outcome will appear here.
+                                    </p>
+                                </div>
+                                <div class="mt-5 pt-4 border-top border-secondary">
+                                    <a href="#" id="modalGithub" target="_blank"
+                                        class="btn btn-outline-warning btn-lg px-5 py-3 rounded-pill fw-bold">
+                                        <i class="bi bi-github me-2"></i> View Project on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5 border-top-dim">
+        <div class="container-fluid px-lg-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mono text-dim mb-0">VINEETH P &copy; 2024. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mono text-dim mb-0">Designed & Developed by Antigravity</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Animate on Scroll JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
